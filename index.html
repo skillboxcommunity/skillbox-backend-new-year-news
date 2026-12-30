@@ -1003,6 +1003,59 @@ footer { border-top: none }
   #life .life-rubric-title { margin-bottom: 24px; }
   #post .answers > div { padding: 22px; }
 }
+</style><style id="responsive-v5">
+/* Reserve space above the photo tape, including after wrapped paragraphs. */
+.section > p + .works-grid,
+.section > p + figure,
+.section > p + .paired-art,
+.section > p + .album-grid { margin-top: clamp(36px, 3.5vw, 52px); }
+#chronicle > .works-grid { margin-top: clamp(36px, 3.5vw, 52px); }
+.works-grid > *, .meme-grid > *, .project-grid > *, .food-grid > *,
+.album-grid > *, .hero-nominations article > *, .answers > *,
+.person > div, .backend-rubrics > div { min-width: 0; }
+.person strong, .top-ten h3 { overflow-wrap: anywhere; }
+.person .avatar { flex-shrink: 0; }
+.masthead { gap: 20px; }
+.work-caption { overflow-wrap: anywhere; }
+@media (min-width:761px) and (max-width:1024px) {
+  .food-grid, .album-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .hero-nominations article { grid-template-columns: minmax(0, 1fr); gap: 24px; }
+  .hero-nominations .person { grid-row: auto; }
+  .top-ten li { gap: 6px 12px; }
+  .top-ten .avatar { width: 58px; }
+  .top-ten h3 { font-size: 19px; }
+  .count { font-size: 1.5em; }
+}
+@media (max-width:1024px) {
+  #most-liked { grid-template-columns: minmax(0, 1fr); gap: 24px; }
+  #most-liked > h3, #most-liked > .person, #most-liked > .reaction,
+  #most-liked > .winner-image, #most-liked > .winner-copy {
+    grid-column: 1; grid-row: auto;
+  }
+  #most-liked > .person { padding-right: 0; }
+  #most-liked > .reaction { justify-self: start; }
+  #most-liked .winner-image { margin-top: 12px; }
+}
+@media (max-width:760px) {
+  #memes .meme-grid, .section .works-grid,
+  .section .food-grid, .section .album-grid,
+  .section .project-grid, .section .paired-art {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  #memes .meme-grid { row-gap: 40px; }
+  .section .works-grid { row-gap: 42px; }
+  .meme-grid .person { margin-bottom: 24px; }
+  .masthead { align-items: flex-start; gap: 16px; }
+  .masthead > a { flex-shrink: 0; }
+  .masthead p { min-width: 0; }
+  .backend-rubrics > div a { padding-block: 16px; }
+  .food-grid .person, .album-grid .person { align-items: flex-start; }
+  .food-grid .person strong, .album-grid .person strong { font-size: 20px; }
+  .food-grid .person span, .album-grid .person span { font-size: 16px; }
+  .work-caption h3 { margin-left: 0; }
+  #most-liked .reaction { flex-wrap: wrap; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 </style></head><body><a class="skip" href="#life">Перейти к выпуску</a><svg aria-hidden="true" class="symbols" xmlns="http://www.w3.org/2000/svg">
 <defs>
 <path d="M24 24V2 M18 7l6 6 6-6 M16 13l8 8 8-8" id="ray"></path>
